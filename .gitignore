@@ -1,0 +1,31 @@
+# === Node / Lambda 共通 ===
+**/node_modules/
+npm-debug.log*
+yarn-error.log*
+.pnpm-store/
+
+# Build / Artifacts
+**/dist/
+**/build/
+**/.out/
+**/coverage/
+**/*.zip
+**/*.tar
+**/*.tgz
+
+# AWS ツール生成物
+**/.aws-sam/
+**/.cdk.out/
+
+# Secrets
+**/.env
+**/.env.*
+
+# OS / IDE
+.DS_Store
+.vscode/
+.idea/
+Thumbs.db
+
+# 余白が欲しいときの空ディレクトリ用
+# （必要なところに手動で .gitkeep を置く）
